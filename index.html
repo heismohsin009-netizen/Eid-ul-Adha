@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EID UL ADHA 🐑</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== PAGE 1: LANDING PAGE ===== -->
+    <section id="page1" class="page active">
+        <div class="stars-bg"></div>
+        <div class="floating-stars" id="floatingStars"></div>
+        <div class="crescent-deco top-left">☪</div>
+        <div class="crescent-deco top-right">☪</div>
+
+        <header class="main-header">
+            <div class="header-inner">
+                <div class="header-icon">🌙</div>
+                <span class="header-title">EID UL ADHA</span>
+                <div class="header-icon">🌙</div>
+            </div>
+            <div class="header-line"></div>
+        </header>
+
+        <div class="hero-content">
+            <div class="salaam-wrap">
+                <p class="salaam-text" id="salaamText">
+                    <span class="word">اَلسَّلَامُ</span>
+                    <span class="word">عَلَيْكُمْ</span>
+                </p>
+                <p class="salaam-roman" id="salaamRoman">Assalam o Alaikum</p>
+            </div>
+
+            <div class="divider-ornament">
+                <span>✦</span><span class="line-ornament"></span><span>🌿</span><span class="line-ornament"></span><span>✦</span>
+            </div>
+
+            <div class="mubarak-wrap" id="mubarakWrap">
+                <h1 class="eid-heading">
+                    <span class="eid-line1">عید الاضحیٰ</span>
+                </h1>
+                <h2 class="mubarak-heading">
+                    <span class="letter" style="--i:0">E</span><span class="letter" style="--i:1">I</span><span class="letter" style="--i:2">D</span>
+                    <span class="letter space"> </span>
+                    <span class="letter" style="--i:4">U</span><span class="letter" style="--i:5">L</span>
+                    <span class="letter space"> </span>
+                    <span class="letter" style="--i:7">A</span><span class="letter" style="--i:8">D</span><span class="letter" style="--i:9">H</span><span class="letter" style="--i:10">A</span>
+                </h2>
+                <h3 class="mubarak-sub">
+                    <span class="letter2" style="--j:0">M</span><span class="letter2" style="--j:1">U</span><span class="letter2" style="--j:2">B</span><span class="letter2" style="--j:3">A</span><span class="letter2" style="--j:4">R</span><span class="letter2" style="--j:5">A</span><span class="letter2" style="--j:6">K</span>
+                    <span class="letter2 space"> </span>
+                    <span class="letter2" style="--j:8">H</span><span class="letter2" style="--j:9">O</span>
+                </h3>
+            </div>
+
+            <div class="to-name-wrap" id="toNameWrap">
+                <p class="dear-text">Dear</p>
+                <p class="name-text">HALLY NOOR</p>
+                <div class="name-underline"></div>
+            </div>
+
+            <div class="emoji-row" id="emojiRow">
+                <span class="emoji-float" style="--d:0s">🌸</span>
+                <span class="emoji-float" style="--d:0.3s">🌿</span>
+                <span class="emoji-float" style="--d:0.6s">🕌</span>
+                <span class="emoji-float" style="--d:0.9s">🌸</span>
+                <span class="emoji-float" style="--d:1.2s">✨</span>
+            </div>
+        </div>
+
+        <div class="cta-wrap" id="ctaWrap">
+            <button class="cta-btn" onclick="goToPage(2)">
+                <span class="btn-icon">🥩</span>
+                <span class="btn-text">Get your Meat Pack</span>
+                <span class="btn-arrow">→</span>
+            </button>
+            <p class="btn-sub">Tap to continue your Eid journey ✨</p>
+        </div>
+
+        <div class="page1-bottom-deco">
+            <span>☪</span>
+            <span>🌙</span>
+            <span>☪</span>
+        </div>
+    </section>
+
+
+    <!-- ===== PAGE 2: CHOOSE YOUR BAKRA ===== -->
+    <section id="page2" class="page">
+        <div class="page2-bg"></div>
+
+        <header class="main-header page2-header">
+            <div class="header-inner">
+                <div class="header-icon">🐑</div>
+                <span class="header-title">CHOOSE YOUR BAKRA</span>
+                <div class="header-icon">🐑</div>
+            </div>
+            <div class="header-line gold"></div>
+        </header>
+
+        <div class="page2-content">
+            <h2 class="section-title">Choose your Fav Bakra</h2>
+            <p class="section-sub">Click on a card to reveal your bakra 👇</p>
+
+            <div class="cards-grid" id="bakraGrid">
+                <!-- Bakra Card 1 -->
+                <div class="reveal-card" id="bakraCard1" onclick="revealCard('bakraCard1', 'bakraImg1', 1)">
+                    <div class="card-front">
+                        <div class="card-front-inner">
+                            <span class="card-icon">🐑</span>
+                            <p>Click to Reveal</p>
+                            <span class="click-hint">Tap here</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <img id="bakraImg1" src="bakra1.jpg" alt="Bakra 1" onerror="this.src='https://placehold.co/300x300/2d5016/white?text=🐑+Bakra+1'">
+                        <div class="card-label">Bakra #1</div>
+                        <button class="select-btn" onclick="selectBakra(1, event)">Choose This One! 🎉</button>
+                    </div>
+                </div>
+
+                <!-- Bakra Card 2 -->
+                <div class="reveal-card" id="bakraCard2" onclick="revealCard('bakraCard2', 'bakraImg2', 2)">
+                    <div class="card-front">
+                        <div class="card-front-inner">
+                            <span class="card-icon">🐑</span>
+                            <p>Click to Reveal</p>
+                            <span class="click-hint">Tap here</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <img id="bakraImg2" src="bakra2.jpg" alt="Bakra 2" onerror="this.src='https://placehold.co/300x300/1a3a6b/white?text=🐑+Bakra+2'">
+                        <div class="card-label">Bakra #2</div>
+                        <button class="select-btn" onclick="selectBakra(2, event)">Choose This One! 🎉</button>
+                    </div>
+                </div>
+
+                <!-- Bakra Card 3 -->
+                <div class="reveal-card" id="bakraCard3" onclick="revealCard('bakraCard3', 'bakraImg3', 3)">
+                    <div class="card-front">
+                        <div class="card-front-inner">
+                            <span class="card-icon">🐑</span>
+                            <p>Click to Reveal</p>
+                            <span class="click-hint">Tap here</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <img id="bakraImg3" src="bakra3.jpg" alt="Bakra 3" onerror="this.src='https://placehold.co/300x300/6b1a1a/white?text=🐑+Bakra+3'">
+                        <div class="card-label">Bakra #3</div>
+                        <button class="select-btn" onclick="selectBakra(3, event)">Choose This One! 🎉</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="selected-notice" id="selectedNotice" style="display:none">
+                <span id="selectedText">✅ Bakra #1 Selected! Moving to your meat pack...</span>
+                <div class="countdown-bar"><div class="countdown-fill" id="countdownFill"></div></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== PAGE 3: MEAT PACK ===== -->
+    <section id="page3" class="page">
+        <div class="page3-bg"></div>
+
+        <header class="main-header page3-header">
+            <div class="header-inner">
+                <div class="header-icon">🥩</div>
+                <span class="header-title">YOUR MEAT PACK</span>
+                <div class="header-icon">🥩</div>
+            </div>
+            <div class="header-line red"></div>
+        </header>
+
+        <div class="page3-content">
+            <h2 class="section-title">Choose your Meat Pack</h2>
+            <p class="section-sub">Select your favourite pack 🎁</p>
+
+            <div class="meat-grid" id="meatGrid">
+                <!-- Meat Pack 1 -->
+                <div class="meat-card" id="meatCard1" onclick="selectMeat(1)">
+                    <div class="meat-img-wrap">
+                        <img src="meat1.jpg" alt="Meat Pack 1" onerror="this.src='https://placehold.co/320x240/8b1a1a/white?text=🥩+Pack+1'">
+                        <div class="meat-overlay">
+                            <span>Select This Pack</span>
+                        </div>
+                    </div>
+                    <div class="meat-info">
+                        <h3>Premium Pack #1</h3>
+                        <p>Fresh & Quality Gosht 🌿</p>
+                    </div>
+                </div>
+
+                <!-- Meat Pack 2 -->
+                <div class="meat-card" id="meatCard2" onclick="selectMeat(2)">
+                    <div class="meat-img-wrap">
+                        <img src="meat2.jpg" alt="Meat Pack 2" onerror="this.src='https://placehold.co/320x240/5c0e0e/white?text=🥩+Pack+2'">
+                        <div class="meat-overlay">
+                            <span>Select This Pack</span>
+                        </div>
+                    </div>
+                    <div class="meat-info">
+                        <h3>Family Pack #2</h3>
+                        <p>Bilkul Fresh Gosht 🌿</p>
+                    </div>
+                </div>
+
+                <!-- Meat Pack 3 -->
+                <div class="meat-card" id="meatCard3" onclick="selectMeat(3)">
+                    <div class="meat-img-wrap">
+                        <img src="meat3.jpg" alt="Meat Pack 3" onerror="this.src='https://placehold.co/320x240/3d0a0a/white?text=🥩+Pack+3'">
+                        <div class="meat-overlay">
+                            <span>Select This Pack</span>
+                        </div>
+                    </div>
+                    <div class="meat-info">
+                        <h3>Special Pack #3</h3>
+                        <p>Zabardast Gosht 🌿</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="selected-pack-wrap" id="selectedPackWrap" style="display:none">
+                <div class="selected-pack-img">
+                    <img id="selectedPackImg" src="" alt="Selected Pack">
+                </div>
+                <div class="pack-confetti" id="packConfetti"></div>
+            </div>
+
+            <div class="special-btn-wrap" id="specialBtnWrap" style="display:none">
+                <button class="special-btn" onclick="goToPage(4)">
+                    Here something special for you 🙃
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== PAGE 4: SPECIAL LETTER ===== -->
+    <section id="page4" class="page">
+        <div class="page4-bg"></div>
+        <div class="petals-container" id="petalsContainer"></div>
+
+        <header class="main-header page4-header">
+            <div class="header-inner">
+                <div class="header-icon">💌</div>
+                <span class="header-title">A SPECIAL MESSAGE</span>
+                <div class="header-icon">💌</div>
+            </div>
+            <div class="header-line rose"></div>
+        </header>
+
+        <div class="letter-wrap">
+            <div class="letter-paper" id="letterPaper">
+                <div class="letter-top-deco">
+                    <span>🌸</span><span>✦</span><span>🌿</span><span>✦</span><span>🌸</span>
+                </div>
+                <p class="letter-dear">Dear HALLY NOOR,</p>
+                <div class="letter-body" id="letterBody">
+                    <!-- Letter content will be inserted here by JS -->
+                    <p class="letter-placeholder">✉️ Special letter is loading...</p>
+                </div>
+                <div class="letter-sign">
+                    <p class="letter-closing">With warm Eid wishes,</p>
+                    <p class="letter-from">— Mohsin Ali 🌙</p>
+                </div>
+                <div class="letter-bottom-deco">
+                    <span>🌸</span><span>✦</span><span>🌿</span><span>✦</span><span>🌸</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-top">
+                    <span class="footer-moon">🌙</span>
+                    <p class="footer-eid">عید مبارک</p>
+                    <span class="footer-moon">🌙</span>
+                </div>
+                <p class="footer-name">Dear HALLY NOOR — May this Eid bring you joy, peace & endless blessings 🌸</p>
+                <div class="footer-divider">✦ ——— ☪ ——— ✦</div>
+                <p class="footer-designed">Designed &amp; Crafted with ❤️ by <strong>Mohsin Ali</strong></p>
+                <p class="footer-date" id="footerDate"></p>
+                <div class="footer-icons">🌿 🕌 🌙 🌸 ✨</div>
+            </div>
+        </footer>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
